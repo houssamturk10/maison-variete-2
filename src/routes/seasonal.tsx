@@ -48,8 +48,8 @@ function SeasonalPage() {
 
             <div className="relative z-10">
               <div className="text-center max-w-2xl mx-auto mb-12">
-                <div className="flex items-center justify-center gap-3 md:gap-5 mb-4">
-                  <span className="w-16 h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
+                <div className="mb-4 flex items-center justify-between gap-2 sm:justify-center sm:gap-10 md:gap-14">
+                  <span className="w-12 h-12 sm:w-16 sm:h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
                     <img
                       src="/images/winter-left-penguin.jpg"
                       alt="Penguin enjoying a cookie"
@@ -57,8 +57,8 @@ function SeasonalPage() {
                       style={{ transform: "scale(2.3)", transformOrigin: "57% 49%" }}
                     />
                   </span>
-                  <h1 className="min-w-0 font-serif text-5xl md:text-6xl leading-tight">Winter Items</h1>
-                  <span className="w-16 h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
+                  <h1 className="min-w-0 flex-1 whitespace-nowrap font-serif text-[1.9rem] leading-tight sm:text-5xl md:text-6xl">Winter Items</h1>
+                  <span className="w-12 h-12 sm:w-16 sm:h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
                     <img
                       src="/images/winter-right-penguin.jpg"
                       alt="Penguin holding a Variétés drink"
@@ -72,15 +72,16 @@ function SeasonalPage() {
                 </p>
               </div>
 
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="grid sm:grid-cols-2 gap-8">
                 {SEASONAL_PRODUCTS.map((product) => (
                   <article key={product.id} className="group relative rounded-[2rem] overflow-hidden glass shadow-soft hover:shadow-luxury transition-all duration-500 hover:-translate-y-2 text-foreground">
                     <div aria-hidden className="aspect-[4/5] overflow-hidden shimmer-bg" />
                     <div className="p-6">
-                      <div className="flex items-baseline justify-between gap-3 mb-5">
+                      <div className="flex items-baseline justify-between gap-3 mb-4">
                         <h2 className="font-serif text-2xl">{product.name}</h2>
                         <span className="shrink-0 font-serif text-xl">${product.price.toFixed(2)}</span>
                       </div>
+                      <p className="mb-5 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">{product.desc}</p>
                       <Button className="w-full h-11 rounded-full text-xs uppercase hover:shadow-luxury transition-all hover:scale-[1.02]" onClick={() => {
                         addItem(product, []);
                         toast.success(`${product.name} added`);
