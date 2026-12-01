@@ -6,8 +6,6 @@ import { Button } from "@/components/ui/button";
 import { SEASONAL_PRODUCTS } from "@/lib/catalog";
 import { useSelection } from "@/lib/selection";
 import { toast } from "sonner";
-import leftIcon from "@/assets/seasonal/winter-left-penguin.jpg.asset.json";
-import rightIcon from "@/assets/seasonal/winter-right-penguin.jpg.asset.json";
 
 export const Route = createFileRoute("/seasonal")({
   head: () => ({
@@ -51,12 +49,22 @@ function SeasonalPage() {
             <div className="relative z-10">
               <div className="text-center max-w-2xl mx-auto mb-12">
                 <div className="flex items-center justify-center gap-3 md:gap-5 mb-4">
-                  <span className="w-14 h-14 shrink-0 flex items-center justify-center">
-                    <img src={leftIcon.url} alt="Penguin enjoying a cookie" className="w-full h-full object-contain" />
+                  <span className="w-16 h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
+                    <img
+                      src="/images/winter-left-penguin.jpg"
+                      alt="Penguin enjoying a cookie"
+                      className="h-full w-full object-cover"
+                      style={{ transform: "scale(2.3)", transformOrigin: "57% 49%" }}
+                    />
                   </span>
                   <h1 className="min-w-0 font-serif text-5xl md:text-6xl leading-tight">Winter Items</h1>
-                  <span className="w-14 h-14 shrink-0 flex items-center justify-center">
-                    <img src={rightIcon.url} alt="Penguin holding a Variétés drink" className="w-full h-full object-contain" />
+                  <span className="w-16 h-16 md:w-28 md:h-28 shrink-0 overflow-hidden rounded-2xl">
+                    <img
+                      src="/images/winter-right-penguin.jpg"
+                      alt="Penguin holding a Variétés drink"
+                      className="h-full w-full object-cover"
+                      style={{ transform: "scale(1.9)", transformOrigin: "50% 47%" }}
+                    />
                   </span>
                 </div>
                 <p className="text-winter-foreground/80 text-base leading-relaxed">
