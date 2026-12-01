@@ -234,6 +234,7 @@ export const SEASONAL_PRODUCTS: CatalogProduct[] = [
     desc: "Iced caramel brulée latte with sweet cream cold foam topped with torched sugar.\nChocolate brownie cookie dipped in powdered sugar.",
     price: 10,
     addOns: [],
+    image: "/images/winter-caramel-latte.jpg",
   },
   {
     id: "winter-special-2",
@@ -241,6 +242,7 @@ export const SEASONAL_PRODUCTS: CatalogProduct[] = [
     desc: "Iced caramel brulée matcha latte with sweet cream cold foam topped with torched sugar.\nChocolate brownie cookie dipped in powdered sugar.",
     price: 10,
     addOns: [],
+    image: "/images/winter-caramel-matcha-latte.jpg",
   },
 ];
 

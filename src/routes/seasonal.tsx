@@ -75,7 +75,17 @@ function SeasonalPage() {
               <div className="grid sm:grid-cols-2 gap-8">
                 {SEASONAL_PRODUCTS.map((product) => (
                   <article key={product.id} className="group relative rounded-[2rem] overflow-hidden glass shadow-soft hover:shadow-luxury transition-all duration-500 hover:-translate-y-2 text-foreground">
-                    <div aria-hidden className="aspect-[4/5] overflow-hidden shimmer-bg" />
+                    <div className="aspect-[4/5] overflow-hidden">
+                      {product.image ? (
+                        <img
+                          src={product.image}
+                          alt={product.name}
+                          className="h-full w-full object-cover"
+                        />
+                      ) : (
+                        <div aria-hidden className="h-full w-full shimmer-bg" />
+                      )}
+                    </div>
                     <div className="p-6">
                       <div className="flex items-baseline justify-between gap-3 mb-4">
                         <h2 className="font-serif text-2xl">{product.name}</h2>
