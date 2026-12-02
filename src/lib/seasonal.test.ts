@@ -11,8 +11,8 @@ describe("seasonal items", () => {
   });
   test("each item names its drink and the brownie cookie it comes with", () => {
     const [latte, matcha] = SEASONAL_PRODUCTS;
-    expect(latte.name).toBe("Iced Caramel Brulée Latte");
-    expect(matcha.name).toBe("Iced Caramel Brulée Matcha Latte");
+    expect(latte.name).toBe("Frost & Sip");
+    expect(matcha.name).toBe("Frost & Sip");
     for (const product of SEASONAL_PRODUCTS) {
       expect(product.desc).toContain("sweet cream cold foam topped with torched sugar");
       expect(product.desc).toContain("Chocolate brownie cookie dipped in powdered sugar");

@@ -323,6 +323,7 @@ function Index() {
               { label: "Menu", href: "#categories" },
               { label: "About", href: "#about" },
               { label: "Contact", href: "#contact" },
+              { label: "Seasonal Items", href: "/seasonal" },
             ].map((l) => (
               <a
                 key={l.label}
@@ -356,7 +357,7 @@ function Index() {
               <br />
               <span className="italic">Go-To.</span>
             </h1>
-            <div className="flex flex-wrap gap-4 justify-center md:justify-start">
+            <div className="flex flex-col items-center md:items-start gap-4">
               <Button
                 size="lg"
                 className="rounded-full px-8 h-14 text-base shadow-luxury hover:shadow-glow transition-all hover:scale-105"
@@ -364,6 +365,17 @@ function Index() {
               >
                 Explore the Collection
                 <ArrowRight className="w-4 h-4" />
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="rounded-full px-8 h-14 text-base whitespace-nowrap transition-all hover:scale-105"
+              >
+                <Link to="/seasonal">
+                  Our newest drops
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
               </Button>
             </div>
 

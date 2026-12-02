@@ -230,7 +230,7 @@ export function getProductPrice(product: CatalogProduct, serving?: string): numb
 export const SEASONAL_PRODUCTS: CatalogProduct[] = [
   {
     id: "winter-special-1",
-    name: "Iced Caramel Brulée Latte",
+    name: "Frost & Sip",
     desc: "Iced caramel brulée latte with sweet cream cold foam topped with torched sugar.\nChocolate brownie cookie dipped in powdered sugar.",
     price: 10,
     addOns: [],
@@ -238,7 +238,7 @@ export const SEASONAL_PRODUCTS: CatalogProduct[] = [
   },
   {
     id: "winter-special-2",
-    name: "Iced Caramel Brulée Matcha Latte",
+    name: "Frost & Sip",
     desc: "Iced caramel brulée matcha latte with sweet cream cold foam topped with torched sugar.\nChocolate brownie cookie dipped in powdered sugar.",
     price: 10,
     addOns: [],

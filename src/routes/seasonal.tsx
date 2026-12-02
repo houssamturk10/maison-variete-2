@@ -54,7 +54,7 @@ function SeasonalPage() {
                       src="/images/winter-left-penguin.jpg"
                       alt="Penguin enjoying a cookie"
                       className="h-full w-full object-cover"
-                      style={{ transform: "scale(2.3)", transformOrigin: "57% 49%" }}
+                      style={{ transform: "scale(-2.3, 2.3)", transformOrigin: "57% 49%" }}
                     />
                   </span>
                   <h1 className="min-w-0 flex-1 whitespace-nowrap font-serif text-[1.9rem] leading-tight sm:text-5xl md:text-6xl">Winter Items</h1>

@@ -28,6 +28,7 @@ const NAV = [
   { label: "Menu", to: "/" as const, hash: "categories" },
   { label: "About", to: "/" as const, hash: "about" },
   { label: "Contact", to: "/" as const, hash: "contact" },
+  { label: "Seasonal Items", to: "/seasonal" as const, mobileOnly: true },
 ];
 
 export function SiteShell({ children }: { children: ReactNode }) {
@@ -63,7 +64,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </Link>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm">
-            {NAV.map((l) => (
+            {NAV.filter((l) => !("mobileOnly" in l)).map((l) => (
               <Link
                 key={l.label}
                 to={l.to}
