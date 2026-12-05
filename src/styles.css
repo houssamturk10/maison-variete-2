@@ -171,6 +171,7 @@
   to { transform: translate3d(var(--drift, 0px), var(--snowfall-distance, 340px), 0); }
 }
 .winter-page-background { --snowfall-distance: 100dvh; }
+.snowfall-button { --snowfall-distance: 56px; }
 .snowflake {
   position: absolute;
   top: 0;

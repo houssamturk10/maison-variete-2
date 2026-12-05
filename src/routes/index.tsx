@@ -370,11 +370,14 @@ function Index() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="rounded-full px-8 h-14 text-base whitespace-nowrap transition-all hover:scale-105"
+                className="snowfall-button relative overflow-hidden rounded-full px-8 h-14 text-base whitespace-nowrap transition-all hover:scale-105 border-transparent bg-winter-background text-winter-foreground hover:bg-winter-background hover:text-winter-foreground"
               >
                 <Link to="/seasonal">
-                  Our newest drops
-                  <ArrowRight className="w-4 h-4" />
+                  <Snowfall />
+                  <span className="relative z-10 inline-flex items-center gap-2">
+                    Our newest drops
+                    <ArrowRight className="w-4 h-4" />
+                  </span>
                 </Link>
               </Button>
             </div>
